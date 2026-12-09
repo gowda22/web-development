@@ -1,0 +1,29 @@
+plugins {
+    id 'com.android.application' version '8.7.3'
+}
+
+android {
+    namespace 'in.gowda.staybook'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'in.gowda.staybook.owner'
+        minSdk 26
+        targetSdk 34
+        versionCode 3
+        versionName '3.0'
+    }
+
+    androidResources {
+        ignoreAssetsPattern '!downloads:!.git:!.svn:.*:<dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~'
+    }
+
+    sourceSets {
+        main {
+            manifest.srcFile 'AndroidManifest.xml'
+            java.srcDirs = ['src']
+            res.srcDirs = ['res']
+            assets.srcDirs = ['../dist']
+        }
+    }
+}

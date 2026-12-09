@@ -1,0 +1,20 @@
+const shapes={
+logo:'<path d="M3 11l5-2v12l-5 2zm7-5 5-2v15l-5 2zm7-3 5-2v15l-5 2z" fill="currentColor" stroke="none"/>',
+grid:'<rect x="3" y="3" width="7" height="7" rx="1.4"/><rect x="14" y="3" width="7" height="7" rx="1.4"/><rect x="3" y="14" width="7" height="7" rx="1.4"/><rect x="14" y="14" width="7" height="7" rx="1.4"/>',
+room:'<path d="M4 21h16M6 21V4l11-1v18M13 12h1"/><path d="M17 5h2v16"/>',
+bill:'<path d="M5 3l2 1 2-1 3 1 3-1 2 1 2-1v18l-2-1-2 1-3-1-3 1-2-1-2 1zM8 8h8M8 12h8M8 16h4"/>',
+wallet:'<path d="M20 8V5H5a2 2 0 0 1 0-4l12 0v4M3 4v15a2 2 0 0 0 2 2h16V8H6"/><path d="M21 12h-6v5h6m-3-2.5h.1"/>',
+settings:'<path d="M4 7h9m5 0h2M4 17h2m5 0h9"/><circle cx="15.5" cy="7" r="2.5"/><circle cx="8.5" cy="17" r="2.5"/>',
+pin:'<path d="M19 10c0 5-7 11-7 11s-7-6-7-11a7 7 0 1 1 14 0z"/><circle cx="12" cy="10" r="2.3"/>',
+calendar:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M7 3v4m10-4v4"/>',
+users:'<circle cx="9" cy="8" r="3"/><path d="M3 20v-2a6 6 0 0 1 12 0v2m-1-15a3 3 0 0 1 0 6m3 3a5 5 0 0 1 4 5"/>',
+plus:'<path d="M12 5v14M5 12h14"/>', close:'<path d="m6 6 12 12m0-12L6 18"/>',
+check:'<path d="m4 12 5 5L20 6"/>', clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v6l4 2"/>',
+search:'<circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/>',chev:'<path d="m8 10 4 4 4-4"/>',
+building:'<path d="M3 21h18M5 21V5l13-2v18M8 8h1m4-1h1m-6 5h1m4-1h1m-5 6h4v4"/>',
+meter:'<path d="m13 2-9 12h7l-1 8 10-13h-8z"/>',
+download:'<path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/>',menu:'<path d="M3 6h18M3 12h18M3 18h18"/>',
+book:'<path d="M4 4h14a2 2 0 0 1 2 2v15H6a2 2 0 0 1-2-2zM7 4v17M10 9h7"/>',
+collect:'<path d="M4 6h16v12H4z"/><circle cx="12" cy="12" r="2.3"/><path d="M4 9c2 0 3-1 3-3m10 0c0 2 1 3 3 3"/>',
+external:'<path d="M14 3h7v7m0-7-11 11m0-9H4v15h15v-6"/>',phone:'<rect x="6" y="2" width="12" height="20" rx="2"/><path d="M10 18h4"/>'
+};export function icon(n,size=20){return '<svg class="ico" aria-hidden="true" width="'+size+'" height="'+size+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">'+shapes[n]+'</svg>'}
