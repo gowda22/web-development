@@ -29,7 +29,10 @@ Financial records stay in the browser or Android installation used for entry. Ch
 This version uses a single-device register with manual backups. A multi-staff or multi-device deployment would need authenticated accounts, access controls, database sync and recovery.
 
 
-## Live web demos
+## Live demos and historical Android builds
 
 - [Staybook Owner](https://staybook-owner.vercel.app/)
-- [Original Staybook web register](https://sri-lakshmi-pg-staybook.redborage8.chatgpt.site/)
+- [Original Staybook](https://sri-lakshmi-pg-staybook.redborage8.chatgpt.site/)
+- [APK downloads & checksums](releases/)
+
+The APK archives were checked for ZIP integrity; install and SMS behavior require testing on a physical Android phone.
