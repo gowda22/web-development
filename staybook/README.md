@@ -27,3 +27,9 @@ Financial records stay in the browser or Android installation used for entry. Ch
 - Static hosting: deploy dist/ on an HTTPS host. No server credentials or tenant data belong in the published source.
 
 This version uses a single-device register with manual backups. A multi-staff or multi-device deployment would need authenticated accounts, access controls, database sync and recovery.
+
+
+## Live web demos
+
+- [Staybook Owner](https://staybook-owner.vercel.app/)
+- [Original Staybook web register](https://sri-lakshmi-pg-staybook.redborage8.chatgpt.site/)
