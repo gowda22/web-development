@@ -18,3 +18,7 @@ See each project folder for source and setup details.
 
 - [Original ChatGPT Sites Portfolio](portfolio/chatgpt-site-original/) — earlier version: [live demo](https://gowda-vl-portfolio.redborage8.chatgpt.site).
 - [Staybook Android downloads](staybook/releases/) and [web deployment packages](staybook/dist/downloads/).
+
+## All project categories
+
+[Open the complete GitHub project catalog](PROJECT-CATALOG.md).
