@@ -9,3 +9,7 @@ Personal developer portfolio: project showcases, technical skills, education, ex
 `python -m http.server 8000`
 
 Open http://localhost:8000. The resume download requires the hosted PDF to remain accessible.
+
+## Earlier version
+
+[Original ChatGPT Sites implementation](chatgpt-site-original/) · [Live demo](https://gowda-vl-portfolio.redborage8.chatgpt.site)

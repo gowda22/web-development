@@ -36,3 +36,7 @@ This version uses a single-device register with manual backups. A multi-staff or
 - [APK downloads & checksums](releases/)
 
 The APK archives were checked for ZIP integrity; install and SMS behavior require testing on a physical Android phone.
+
+## Recovered web distribution packages and regression checks
+
+The published Staybook Site source matches the existing GitHub Android and web code. The downloadable bundles in `dist/downloads/` were recovered from that Site. The billing and rent regression scripts both passed on December 23, 2026: `node tests/billing.mjs` and `node tests/rent.mjs`. This verifies date, amount and ledger logic, not actual Android delivery.
